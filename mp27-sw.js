@@ -11,7 +11,7 @@
    =====================================================================
    MISE À JOUR — À LIRE AVANT CHAQUE PUSH :
    À chaque push qui modifie index.html (ou ce fichier), incrémenter
-   CACHE_VERSION ci-dessous (mp27-v1 -> mp27-v2 -> ...).
+   CACHE_VERSION ci-dessous (mp27-v2 -> mp27-v3 -> ...).
    Au premier chargement après le push, le navigateur détecte le nouveau
    SW, qui installe le NOUVEAU cache et SUPPRIME l'ancien à l'activation
    (skipWaiting + clients.claim) ; la page se recharge une fois via
@@ -23,7 +23,7 @@
    ===================================================================== */
 "use strict";
 
-var CACHE_VERSION = "mp27-v1";
+var CACHE_VERSION = "mp27-v2";
 var CACHE_NAME = "mp27-cache-" + CACHE_VERSION;
 
 var SUPABASE_URL = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";
