@@ -28,7 +28,7 @@
    ===================================================================== */
 "use strict";
 
-var CACHE_VERSION = "mp27-v10";
+var CACHE_VERSION = "mp27-v11";
 var CACHE_PREFIX = "mp27-cache-";
 var CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
