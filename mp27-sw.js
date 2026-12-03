@@ -14,7 +14,7 @@
    =====================================================================
    MISE À JOUR — À LIRE AVANT CHAQUE PUSH :
    À chaque push qui modifie index.html (ou ce fichier), incrémenter
-   CACHE_VERSION ci-dessous (mp27-v6 -> mp27-v6 -> ...).
+   CACHE_VERSION ci-dessous (mp27-v9 -> mp27-v10 -> ...).
    Au premier chargement après le push, le navigateur détecte le nouveau
    SW, qui installe le NOUVEAU cache et SUPPRIME l'ancien à l'activation
    (skipWaiting + clients.claim). Le nouveau SW s'installe et ATTEND :
@@ -28,7 +28,7 @@
    ===================================================================== */
 "use strict";
 
-var CACHE_VERSION = "mp27-v7";
+var CACHE_VERSION = "mp27-v10";
 var CACHE_PREFIX = "mp27-cache-";
 var CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
